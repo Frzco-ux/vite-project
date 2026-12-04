@@ -17,20 +17,23 @@ function Inquiry() {
       className="xeory-inquiry"
       id="inquiry"
     >
-      <SectionHeading eyebrow="INQUIRY" id="inquiry-title" title="お問い合わせ" />
+      <SectionHeading
+        eyebrow="INQUIRY"
+        id="inquiry-title"
+        title="お問い合わせ"
+      />
       <form className="xeory-inquiry-form" onSubmit={handleSubmit}>
         <label className="xeory-inquiry-field">
-          <span>お名前 <span className="xeory-required">必須</span></span>
+          <span>
+            お名前 <span className="xeory-required">必須</span>
+          </span>
           <input autoComplete="name" name="name" required />
         </label>
         <label className="xeory-inquiry-field">
-          <span>メールアドレス <span className="xeory-required">必須</span></span>
-          <input
-            autoComplete="email"
-            name="email"
-            required
-            type="email"
-          />
+          <span>
+            メールアドレス <span className="xeory-required">必須</span>
+          </span>
+          <input autoComplete="email" name="email" required type="email" />
         </label>
         <label className="xeory-inquiry-field">
           <span>題名</span>

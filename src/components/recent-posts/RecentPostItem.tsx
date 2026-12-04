@@ -7,12 +7,7 @@ export interface RecentPostItemProps {
   title: string
 }
 
-function RecentPostItem({
-  category,
-  date,
-  image,
-  title,
-}: RecentPostItemProps) {
+function RecentPostItem({ category, date, image, title }: RecentPostItemProps) {
   return (
     <article className="recent-post-item">
       <a className="recent-post-link" href="#">

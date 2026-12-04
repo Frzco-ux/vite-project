@@ -58,7 +58,11 @@ const features = [
 
 function Features() {
   return (
-    <section aria-labelledby="features-title" className="xeory-features" id="features">
+    <section
+      aria-labelledby="features-title"
+      className="xeory-features"
+      id="features"
+    >
       <SectionHeading
         eyebrow="FEATURE"
         id="features-title"

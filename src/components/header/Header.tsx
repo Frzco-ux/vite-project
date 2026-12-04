@@ -31,7 +31,11 @@ function Header({ brand = 'XeoryExtension' }: HeaderProps) {
           id="xeory-navigation"
         >
           {navigationLinks.map((link) => (
-            <a className="xeory-header-nav-link" href={link.href} key={link.href}>
+            <a
+              className="xeory-header-nav-link"
+              href={link.href}
+              key={link.href}
+            >
               {link.label}
             </a>
           ))}
