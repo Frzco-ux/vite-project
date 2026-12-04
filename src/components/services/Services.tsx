@@ -25,7 +25,11 @@ function Services() {
       className="xeory-services"
       id="services"
     >
-      <SectionHeading eyebrow="SERVICE" id="services-title" title="サービス紹介" />
+      <SectionHeading
+        eyebrow="SERVICE"
+        id="services-title"
+        title="サービス紹介"
+      />
 
       <div className="xeory-services-grid">
         {services.map((service, index) => (
@@ -36,9 +40,7 @@ function Services() {
             <div className="xeory-service-content">
               <p className="xeory-service-english">{service.englishTitle}</p>
               <h3>{service.title}</h3>
-              <p className="xeory-service-description">
-                {service.description}
-              </p>
+              <p className="xeory-service-description">{service.description}</p>
               <a
                 className="xeory-service-link"
                 href={service.href}
